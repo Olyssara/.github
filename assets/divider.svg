@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="presentation">
-  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-  <rect x="0" y="19" width="1200" height="2" fill="#2a2a2a" opacity="0.9"/>
-  <rect x="-260" y="18" width="260" height="4" fill="url(#g)"><animateTransform attributeName="transform" type="translate" values="0 0;1460 0" dur="5s" repeatCount="indefinite"/></rect>
-  <rect x="540" y="2" width="120" height="36" rx="18" fill="#050505" stroke="#2a2a2a" stroke-width="1.5"/>
-  <g transform="translate(600 20)"><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="10s" repeatCount="indefinite"/>
-    <path d="M-14 -5 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0 Z M-4 5 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0 Z" fill="#fff" fill-rule="evenodd"/></g></g>
-</svg>
